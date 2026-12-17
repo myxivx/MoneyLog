@@ -4,6 +4,8 @@
 
 수입과 지출을 기록하고 월별 잔액 및 소비 패턴을 확인할 수 있는 개인 소비 관리 웹 애플리케이션입니다.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-MoneyLog-5B65D8?style=for-the-badge)](https://myxivx.github.io/MoneyLog/)
+
 ## 프로젝트 개요
 
 일상에서 발생하는 소비 내역을 간편하게 기록하고, 사용자가 자신의 수입과 지출 현황을 한눈에 파악할 수 있도록 대시보드를 구성했습니다.
